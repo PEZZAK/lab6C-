@@ -183,6 +183,10 @@ Calculate(multiply): 24
 
 Проверка ввода: пустое название или год `3000` – сообщение об ошибке и повторный запрос всех данных книги.
 
+<img width="728" height="126" alt="3 4" src="https://github.com/user-attachments/assets/db9839e7-dd3e-4fe5-969b-4cbc610f9f90" />
+<img width="721" height="25" alt="3 3" src="https://github.com/user-attachments/assets/ee511a08-d127-4d9c-9b03-399719f23b20" />
+<img width="627" height="25" alt="3 2" src="https://github.com/user-attachments/assets/79b6d47d-5ee5-47a8-a549-e87055b8ae8f" />
+<img width="745" height="26" alt="3 1" src="https://github.com/user-attachments/assets/7ad7c85f-7725-416f-a75c-658302ccda42" />
 
 
 ## Задача 2
@@ -211,8 +215,7 @@ Calculate(multiply): 24
 Точка 5: X = 27, Y = 34
 ```
 
-
-
+<img width="469" height="129" alt="3" src="https://github.com/user-attachments/assets/411983da-6256-4a43-8f9e-47d10d66441f" />
 
 # Задание 4
 
@@ -258,7 +261,9 @@ Calculate(multiply): 24
 
 Проверка ввода: для N ввести `0`, должно появиться «N должно быть больше нуля. Введите N заново:».
 
-![Задание 4, задача 1](screenshots/4_1.png)
+<img width="676" height="147" alt="4 2" src="https://github.com/user-attachments/assets/014e1976-8505-446e-a3c2-a03d97efad65" />
+<img width="568" height="110" alt="4 1" src="https://github.com/user-attachments/assets/f3479d25-1656-46a5-8f91-d6f90279b6b1" />
+
 
 ## Задача 2
 
@@ -289,7 +294,8 @@ Calculate(multiply): 24
 Шарик: мяу! (но это собака)
 ```
 
-![Задание 4, задача 2](screenshots/4_2.png)
+<img width="592" height="90" alt="4 3" src="https://github.com/user-attachments/assets/82040410-59e9-4cfc-b49e-3fa66f2b8ef7" />
+
 
 ## Задача 3
 
@@ -335,7 +341,7 @@ Calculate(multiply): 24
 Кот Рыжик мяукал 5 раз (ожидается 5)
 ```
 
-![Задание 4, задача 3](screenshots/4_3.png)
+<img width="469" height="149" alt="4 4" src="https://github.com/user-attachments/assets/9c8a8642-9c69-4784-a787-58591eaccab9" />
 
 # Задание 5
 
@@ -396,7 +402,8 @@ Calculate(multiply): 24
 
 Проверка отрицательного знаменателя: ввести числитель `1`, знаменатель `-2`, дробь должна быть показана как `-1/2`. Проверка нулевого знаменателя: ввести знаменатель `0`, должно появиться сообщение об ошибке и повторный запрос числителя и знаменателя. Проверка деления на ноль: взять `f2 = 0/5`, в строке деления вместо результата появится «ошибка (Деление на ноль невозможно.)», остальные строки будут выведены.
 
-![Задание 5, задача 1](screenshots/5_1.png)
+<img width="804" height="347" alt="5 1" src="https://github.com/user-attachments/assets/0e0ecd37-1d6e-4634-ae46-96a7173eea78" />
+
 
 ## Задача 2
 
@@ -421,7 +428,7 @@ Calculate(multiply): 24
 
 В демонстрации выводятся строки `Сравнение 1/3 и 2/3: False` и `Клон 1/3 = 1/3. Равны? True`.
 
-![Задание 5, задача 2](screenshots/5_2.png)
+<img width="282" height="54" alt="555" src="https://github.com/user-attachments/assets/e5f5c9ee-7d7d-4f27-ae49-53dcd3cfe084" />
 
 ## Задача 3
 
@@ -446,7 +453,7 @@ Calculate(multiply): 24
 Клон 1/3 = 1/3. Равны? True
 ```
 
-![Задание 5, задача 3](screenshots/5_3.png)
+<img width="264" height="26" alt="клон" src="https://github.com/user-attachments/assets/a6c4eff7-04f5-440d-be3b-e4db3e8bcd13" />
 
 ## Задача 4
 
@@ -476,4 +483,5 @@ Calculate(multiply): 24
 После SetNumerator(2): дробь 2/3, вещ. значение = 0,6666666666666666
 ```
 
-![Задание 5, задача 4](screenshots/5_4.png)
+<img width="636" height="90" alt="5555" src="https://github.com/user-attachments/assets/45ad59c0-f285-4798-a5ff-f32e6572b445" />
+
