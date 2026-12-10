@@ -41,9 +41,9 @@
 Умножение: 8 * 3 = 24
 ```
 
-Проверка ввода: вместо числа ввести `abc`, должно появиться сообщение «Некорректный ввод. Введите целое число:». Проверка переполнения: ввести `2147483647` и `1`, в строке сложения вместо результата появится сообщение об ошибке, остальные строки будут выведены, программа продолжит работу.
+Проверка ввода: вместо числа ввести `abc`, должно появиться сообщение «Некорректный ввод. Введите целое число:». 
 
-![Задание 1, задача 1](screenshots/1_1.png)
+<img width="432" height="224" alt="6 1" src="https://github.com/user-attachments/assets/471f884c-8873-41c8-977f-fa3ceb09024a" />
 
 ## Задача 2
 
@@ -82,7 +82,8 @@ Calculate(subtract): 5
 Calculate(multiply): 24
 ```
 
-![Задание 1, задача 2](screenshots/1_2.png)
+<img width="432" height="224" alt="6 1" src="https://github.com/user-attachments/assets/3ac6a732-4bcc-40c0-aab3-8377007cfabd" />
+
 
 # Задание 2
 
@@ -116,7 +117,10 @@ Calculate(multiply): 24
 
 Пример вывода: `"топот" — палиндром? True`.
 
-![Задание 2, задача 1](screenshots/2_1.png)
+<img width="635" height="64" alt="6 2 3" src="https://github.com/user-attachments/assets/64289b15-0216-404b-9f3d-68fbb6a2ba75" />
+<img width="464" height="60" alt="6 2 2" src="https://github.com/user-attachments/assets/2817aefb-3109-47b1-acd1-0f2f40adbe2b" />
+<img width="448" height="62" alt="6 2" src="https://github.com/user-attachments/assets/a272fb53-3750-4516-9c74-1d62dd183424" />
+
 
 ## Задача 2
 
@@ -139,9 +143,11 @@ Calculate(multiply): 24
 | Ввод | Ожидаемый результат |
 |---|---|
 | `1 2 3 4 5 6` | Сумма чётных чисел в коллекции: 12 |
-| `7 9 11` | Сумма чётных чисел в коллекции: 0 |
+| `-1 -2 1.2 7 9 11` | Сумма чётных чисел в коллекции: -2 |
 
-![Задание 2, задача 2](screenshots/2_2.png)
+<img width="408" height="65" alt="6 2 5" src="https://github.com/user-attachments/assets/c59d03d9-020d-4a0a-8e81-1c46780ef569" />
+<img width="428" height="66" alt="6 2 4" src="https://github.com/user-attachments/assets/bd128df9-07c3-4b71-b9eb-6b96604ed802" />
+
 
 # Задание 3
 
@@ -177,7 +183,7 @@ Calculate(multiply): 24
 
 Проверка ввода: пустое название или год `3000` – сообщение об ошибке и повторный запрос всех данных книги.
 
-![Задание 3, задача 1](screenshots/3_1.png)
+
 
 ## Задача 2
 
@@ -205,7 +211,8 @@ Calculate(multiply): 24
 Точка 5: X = 27, Y = 34
 ```
 
-![Задание 3, задача 2](screenshots/3_2.png)
+
+
 
 # Задание 4
 
